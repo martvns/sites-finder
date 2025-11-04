@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Least Popular Sites Finder</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "/js/main.js": "./js/main.js",
+      "/js/ui.js": "./js/ui.js",
+      "/js/generator.js": "./js/generator.js"
+    }
+  }
+  </script>
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Least Popular Sites</div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 class="title">Discover the internet's most obscure corners</h1>
+      <p class="subtitle">Click the Google-style button to see what it finds.</p>
+
+      <button id="googleBtn" class="google-btn">
+        <span class="g">G</span><span class="o">o</span><span class="o2">o</span><span class="g2">g</span><span class="l">l</span><span class="e">e</span>
+      </button>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+
+    <section id="results" class="results" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <button id="retryBtn" class="retry-btn" hidden>Search again</button>
+    <p class="note">Results are playful, procedurally generated suggestions of obscure sites.</p>
+  </footer>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
